@@ -19,5 +19,10 @@ RSpec.describe StringCalculator do
       expect(calculator.add('1,5')).to eq(6)
       expect(calculator.add('1,2')).to eq(3)
     end
+
+    it 'returns sum for multiple comma-separated numbers' do
+      expect(calculator.add('1,2,3,4,5')).to eq(15)
+      expect(calculator.add('2,2,2,2,2')).to eq(10)
+    end
   end
 end
