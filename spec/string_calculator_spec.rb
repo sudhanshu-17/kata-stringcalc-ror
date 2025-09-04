@@ -24,5 +24,10 @@ RSpec.describe StringCalculator do
       expect(calculator.add('1,2,3,4,5')).to eq(15)
       expect(calculator.add('2,2,2,2,2')).to eq(10)
     end
+
+    it 'handles new lines between numbers' do
+      expect(calculator.add("1\n2,3")).to eq(6)
+      expect(calculator.add("1,2\n3")).to eq(6)
+    end
   end
 end
