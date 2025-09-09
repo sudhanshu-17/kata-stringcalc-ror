@@ -49,5 +49,15 @@ RSpec.describe StringCalculator do
             .to raise_error(ArgumentError, 'negative numbers not allowed -4,-5')
       end
     end
+    context 'edge cases' do
+      it 'handles empty segments gracefully' do
+        expect(calculator.add('1,,2')).to eq(3)
+        expect(calculator.add("1,\n,2")).to eq(3)
+      end
+
+      it 'handles zero values' do
+        expect(calculator.add('0,1,0')).to eq(1)
+      end
+    end
   end
 end
