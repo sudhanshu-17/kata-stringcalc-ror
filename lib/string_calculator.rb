@@ -5,7 +5,10 @@ class StringCalculator
     return 0 if numbers.empty?
 
     delimiter, numbers_to_process = parse_delimiter_and_numbers(numbers)
-    numbers_to_process.split(delimiter).map(&:to_i).sum
+    number_array = extract_numbers(numbers_to_process, delimiter)
+
+    validate_no_negatives(number_array)
+    number_array.sum
   end
 
   private
@@ -19,5 +22,20 @@ class StringCalculator
     else
       [/[,\n]/, numbers]
     end
+  end
+
+  def extract_numbers(numbers_string, delimiter)
+    numbers_string.split(delimiter)
+        .reject(&:empty?)
+        .map(&:to_i)
+  end
+
+  def validate_no_negatives(numbers)
+    negatives = numbers.select(&:negative?)
+
+    return if negatives.empty?
+
+    negative_list = negatives.join(',')
+    raise ArgumentError, "negative numbers not allowed #{negative_list}"
   end
 end
