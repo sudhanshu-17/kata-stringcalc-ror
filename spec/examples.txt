@@ -1,12 +1,12 @@
 example_id                                | status | run_time        |
 ----------------------------------------- | ------ | --------------- |
-./spec/string_calculator_spec.rb[1:1:1]   | passed | 0.00011 seconds |
-./spec/string_calculator_spec.rb[1:1:2]   | passed | 0.00009 seconds |
-./spec/string_calculator_spec.rb[1:1:3]   | passed | 0.00014 seconds |
-./spec/string_calculator_spec.rb[1:1:4]   | passed | 0.00061 seconds |
-./spec/string_calculator_spec.rb[1:1:5]   | passed | 0.0001 seconds  |
-./spec/string_calculator_spec.rb[1:1:6:1] | passed | 0.00016 seconds |
-./spec/string_calculator_spec.rb[1:1:7:1] | passed | 0.00132 seconds |
-./spec/string_calculator_spec.rb[1:1:7:2] | passed | 0.00015 seconds |
-./spec/string_calculator_spec.rb[1:1:8:1] | passed | 0.0001 seconds  |
-./spec/string_calculator_spec.rb[1:1:8:2] | passed | 0.0001 seconds  |
+./spec/string_calculator_spec.rb[1:1:1]   | passed | 0.00007 seconds |
+./spec/string_calculator_spec.rb[1:1:2]   | passed | 0.0001 seconds  |
+./spec/string_calculator_spec.rb[1:1:3]   | passed | 0.00006 seconds |
+./spec/string_calculator_spec.rb[1:1:4]   | passed | 0.00064 seconds |
+./spec/string_calculator_spec.rb[1:1:5]   | passed | 0.00007 seconds |
+./spec/string_calculator_spec.rb[1:1:6:1] | passed | 0.00021 seconds |
+./spec/string_calculator_spec.rb[1:1:7:1] | passed | 0.00016 seconds |
+./spec/string_calculator_spec.rb[1:1:7:2] | passed | 0.00111 seconds |
+./spec/string_calculator_spec.rb[1:1:8:1] | passed | 0.00008 seconds |
+./spec/string_calculator_spec.rb[1:1:8:2] | passed | 0.00006 seconds |

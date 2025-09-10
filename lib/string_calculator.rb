@@ -26,8 +26,8 @@ class StringCalculator
 
   def extract_numbers(numbers_string, delimiter)
     numbers_string.split(delimiter)
-        .reject(&:empty?)
-        .map(&:to_i)
+                  .reject(&:empty?)
+                  .map(&:to_i)
   end
 
   def validate_no_negatives(numbers)

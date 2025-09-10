@@ -41,14 +41,15 @@ RSpec.describe StringCalculator do
     context 'with negative numbers' do
       it 'raises exception for single negative number' do
         expect { calculator.add('-1') }
-            .to raise_error(ArgumentError, 'negative numbers not allowed -1')
+          .to raise_error(ArgumentError, 'negative numbers not allowed -1')
       end
 
       it 'shows all negative numbers in exception message' do
         expect { calculator.add('2,-4,3,-5') }
-            .to raise_error(ArgumentError, 'negative numbers not allowed -4,-5')
+          .to raise_error(ArgumentError, 'negative numbers not allowed -4,-5')
       end
     end
+
     context 'edge cases' do
       it 'handles empty segments gracefully' do
         expect(calculator.add('1,,2')).to eq(3)
